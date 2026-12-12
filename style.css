@@ -101,19 +101,21 @@ h1 {
   font-style: italic;
 }
 
+
 .subtitle {
   margin-top: 0;
-  color: #424242;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 1.1rem;
-  font-style: normal;
+  color: #424b68;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 500;
 }
 
 .intro {
   max-width: 650px;
   margin: 28px 0;
-  color: #424b68;
-  font-family: 'DM Sans', sans-serif;
+  color: #4a5374;
+  font-family:'Playfair Display', serif;
   font-size: 1.1rem;
   line-height: 1.7;
   font-style: normal;
